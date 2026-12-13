@@ -1,3 +1,4 @@
+!!SPOILERS!!
 Hello! 
 Thank you for checking out Escape To Parad11se 
 This was made for the MFG - Gamblers jam in 8 days!
