@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://d0en10vvf5q2v"]
+
+[ext_resource type="Script" uid="uid://bmuquo4ime26" path="res://Levels/title_screen.gd" id="1_1lkgl"]
+[ext_resource type="Texture2D" uid="uid://dds8trehq83ma" path="res://Assets/Sprites/TitleScreen/title screen1.png" id="1_frj5v"]
+[ext_resource type="Texture2D" uid="uid://dr7ownffm5cov" path="res://Assets/Sprites/TitleScreen/plzybutton.png" id="2_g5eml"]
+[ext_resource type="Script" uid="uid://d04ogxv5r7yf" path="res://Levels/play.gd" id="3_1lkgl"]
+[ext_resource type="Texture2D" uid="uid://skxs0e6qt0lb" path="res://Assets/Sprites/TitleScreen/loadbutton.png" id="3_17dc4"]
+[ext_resource type="Texture2D" uid="uid://b4uvfxy1r4snn" path="res://Assets/Sprites/TitleScreen/creditsbutton.png" id="4_1lkgl"]
+[ext_resource type="AudioStream" uid="uid://udwdt5sof62s" path="res://Assets/Music/Title.mp3" id="7_i7t4j"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g7pa3"]
+bg_color = Color(0.23921569, 0.23921569, 0.23921569, 1)
+
+[node name="TitleScreen" type="Control" unique_id=2102020756]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1lkgl")
+
+[node name="Title" type="TextureRect" parent="." unique_id=1180505264]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_frj5v")
+
+[node name="Play" type="TextureButton" parent="Title" unique_id=1573125802]
+z_index = 5
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -512.0
+offset_top = -264.0
+offset_right = 512.0
+offset_bottom = 336.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+disabled = true
+button_mask = 0
+texture_normal = ExtResource("2_g5eml")
+texture_pressed = ExtResource("2_g5eml")
+texture_hover = ExtResource("2_g5eml")
+texture_disabled = ExtResource("2_g5eml")
+texture_focused = ExtResource("2_g5eml")
+script = ExtResource("3_1lkgl")
+
+[node name="PlayButton" type="Button" parent="Title/Play" unique_id=1449569676]
+modulate = Color(0.50980395, 0.50980395, 0.50980395, 0)
+z_index = 10
+layout_mode = 0
+offset_left = 399.0
+offset_top = 235.0
+offset_right = 579.0
+offset_bottom = 343.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/focus = SubResource("StyleBoxFlat_g7pa3")
+
+[node name="Load" type="TextureButton" parent="Title" unique_id=798175022]
+visible = false
+z_index = 5
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -512.0
+offset_top = 333.0
+offset_right = 512.0
+offset_bottom = 933.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+disabled = true
+button_mask = 0
+texture_normal = ExtResource("3_17dc4")
+texture_pressed = ExtResource("3_17dc4")
+texture_hover = ExtResource("3_17dc4")
+texture_disabled = ExtResource("3_17dc4")
+texture_focused = ExtResource("3_17dc4")
+
+[node name="LoadButton" type="Button" parent="Title/Load" unique_id=1696708702]
+modulate = Color(1, 1, 1, 0)
+z_index = 10
+layout_mode = 0
+offset_left = 405.0
+offset_top = 356.0
+offset_right = 585.0
+offset_bottom = 464.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/focus = SubResource("StyleBoxFlat_g7pa3")
+
+[node name="Credits" type="TextureButton" parent="Title" unique_id=1867163873]
+z_index = 5
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -512.0
+offset_top = -354.0
+offset_right = 512.0
+offset_bottom = 246.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+disabled = true
+button_mask = 0
+texture_normal = ExtResource("4_1lkgl")
+texture_pressed = ExtResource("4_1lkgl")
+texture_hover = ExtResource("4_1lkgl")
+texture_disabled = ExtResource("4_1lkgl")
+texture_focused = ExtResource("4_1lkgl")
+
+[node name="CreditsButton" type="Button" parent="Title/Credits" unique_id=1016522354]
+modulate = Color(1, 1, 1, 0)
+z_index = 10
+layout_mode = 0
+offset_left = 405.0
+offset_top = 483.0
+offset_right = 585.0
+offset_bottom = 591.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_g7pa3")
+theme_override_styles/focus = SubResource("StyleBoxFlat_g7pa3")
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=580076724]
+stream = ExtResource("7_i7t4j")
+volume_db = -10.948
+autoplay = true
+parameters/looping = true
+
+[connection signal="mouse_entered" from="Title/Play/PlayButton" to="." method="_on_play_button_mouse_entered"]
+[connection signal="mouse_exited" from="Title/Play/PlayButton" to="." method="_on_play_button_mouse_exited"]
+[connection signal="pressed" from="Title/Play/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="mouse_entered" from="Title/Load/LoadButton" to="." method="_on_load_button_mouse_entered"]
+[connection signal="mouse_exited" from="Title/Load/LoadButton" to="." method="_on_load_button_mouse_exited"]
+[connection signal="pressed" from="Title/Load/LoadButton" to="." method="_on_load_button_pressed"]
+[connection signal="mouse_entered" from="Title/Credits/CreditsButton" to="." method="_on_credits_button_mouse_entered"]
+[connection signal="mouse_exited" from="Title/Credits/CreditsButton" to="." method="_on_credits_button_mouse_exited"]
+[connection signal="pressed" from="Title/Credits/CreditsButton" to="." method="_on_credits_button_pressed"]

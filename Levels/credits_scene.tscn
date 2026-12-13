@@ -1,0 +1,366 @@
+[gd_scene format=3 uid="uid://b2svtt2gnndxk"]
+
+[ext_resource type="Script" uid="uid://dogg0d2lp3cnl" path="res://Levels/credits_scene.gd" id="1_02qpv"]
+[ext_resource type="FontFile" uid="uid://nyxr8wp2mlj2" path="res://Assets/Fonts/Main.otf" id="2_ge7ks"]
+[ext_resource type="AudioStream" uid="uid://b6smwy04e411g" path="res://Assets/Music/Credits.mp3" id="3_ghv6g"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g7pa3"]
+bg_color = Color(0.01773239, 0.017732393, 0.017732384, 1)
+
+[node name="CreditsScene" type="Control" unique_id=1491654962]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_02qpv")
+
+[node name="Black" type="Panel" parent="." unique_id=1977083804]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_g7pa3")
+
+[node name="Scroll" type="Control" parent="Black" unique_id=1430851285]
+layout_mode = 1
+anchor_top = -0.19100001
+anchor_bottom = -0.19100001
+offset_left = 1.0
+offset_top = 139.768
+offset_right = 41.0
+offset_bottom = 179.768
+
+[node name="Title" type="Label" parent="Black/Scroll" unique_id=1187698499]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 311.0
+offset_right = 801.0
+offset_bottom = 86.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 62
+text = "Credits"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="CodeApprover" type="Label" parent="Black/Scroll" unique_id=1553471288]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 312.0
+offset_top = 522.0
+offset_right = 802.0
+offset_bottom = 663.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Code Approver:
+cataili
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="CodeMaker" type="Label" parent="Black/Scroll" unique_id=846721075]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 312.0
+offset_top = 664.0
+offset_right = 802.0
+offset_bottom = 805.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Code Maker:
+cataili
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Programmer" type="Label" parent="Black/Scroll" unique_id=861844105]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 312.0
+offset_top = 802.0
+offset_right = 802.0
+offset_bottom = 943.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Programmer:
+cataili
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="CodeDev" type="Label" parent="Black/Scroll" unique_id=1382756878]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 312.0
+offset_top = 943.0
+offset_right = 802.0
+offset_bottom = 1084.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Code Developer:
+cataili
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Hacker" type="Label" parent="Black/Scroll" unique_id=2143944337]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 312.0
+offset_top = 1091.0
+offset_right = 802.0
+offset_bottom = 1232.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Hacker:
+cataili
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Skiddie" type="Label" parent="Black/Scroll" unique_id=50944354]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 312.0
+offset_top = 1222.0
+offset_right = 802.0
+offset_bottom = 1363.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Skiddie:
+cataili"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="SpriteMaker" type="Label" parent="Black/Scroll" unique_id=532558773]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 310.0
+offset_top = 1470.0
+offset_right = 800.0
+offset_bottom = 1611.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Sprite Maker:
+deepseavampire
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ArtStuff" type="Label" parent="Black/Scroll" unique_id=2102203258]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 315.0
+offset_top = 1343.0
+offset_right = 805.0
+offset_bottom = 1484.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 62
+text = "---ART STUFF---"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Backgrounds" type="Label" parent="Black/Scroll" unique_id=1687697014]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 310.0
+offset_top = 1630.0
+offset_right = 800.0
+offset_bottom = 1771.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Backgrounds:
+deepseavampire
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Icons" type="Label" parent="Black/Scroll" unique_id=1628027080]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 310.0
+offset_top = 1776.0
+offset_right = 800.0
+offset_bottom = 1917.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Icons:
+deepseavampire
+(cataili did 1 icon)"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Cards" type="Label" parent="Black/Scroll" unique_id=582871926]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 310.0
+offset_top = 1930.0
+offset_right = 800.0
+offset_bottom = 2071.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Cards:
+deepseavampire
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Dialogue" type="Label" parent="Black/Scroll" unique_id=1983601272]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 310.0
+offset_top = 2072.0
+offset_right = 800.0
+offset_bottom = 2213.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Dialogue:
+deepseavampire
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Story" type="Label" parent="Black/Scroll" unique_id=1197719414]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 310.0
+offset_top = 2199.0
+offset_right = 800.0
+offset_bottom = 2388.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Story:
+deepseavampire
+(kinda cataili 2)
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Textbox" type="Label" parent="Black/Scroll" unique_id=1782704997]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 311.0
+offset_top = 2386.0
+offset_right = 801.0
+offset_bottom = 2527.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Textbox + Buttons:
+deepseavampire
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Thanks" type="Label" parent="Black/Scroll" unique_id=1807698927]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 311.0
+offset_top = 2544.0
+offset_right = 801.0
+offset_bottom = 2685.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "!!!THANKS FOR PLAYING!!!"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Main" type="Label" parent="Black/Scroll" unique_id=738138718]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 312.0
+offset_top = 87.0
+offset_right = 802.0
+offset_bottom = 324.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Coder:
+cataili
+
+Artist:
+deepseavampire"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="CodeWriter" type="Label" parent="Black/Scroll" unique_id=1247365031]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 311.0
+offset_top = 397.0
+offset_right = 801.0
+offset_bottom = 490.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_ge7ks")
+theme_override_font_sizes/font_size = 32
+text = "Code Writer:
+cataili"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="TimeBeforeScroll" type="Timer" parent="." unique_id=874563803]
+wait_time = 1.2
+
+[node name="TimeAfterEnd" type="Timer" parent="." unique_id=709313917]
+wait_time = 32.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=692346639]
+stream = ExtResource("3_ghv6g")
+volume_db = -4.561
+autoplay = true
+parameters/looping = true

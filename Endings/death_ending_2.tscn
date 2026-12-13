@@ -1,0 +1,329 @@
+[gd_scene format=3 uid="uid://b2yyxayluaxfm"]
+
+[ext_resource type="Texture2D" uid="uid://dxgsvr0cxw5li" path="res://Assets/Sprites/Endings/kissopenEyes1.png" id="1_7ge75"]
+[ext_resource type="Script" uid="uid://dhs0estbv8gj8" path="res://Endings/death_ending_2.gd" id="1_hr4es"]
+[ext_resource type="Texture2D" uid="uid://cm5tjhilxfxy" path="res://Assets/Characters/Coast.png" id="2_arfht"]
+[ext_resource type="Texture2D" uid="uid://dpau8h38drubp" path="res://Assets/Sprites/Endings/kissclosedEyes2.png" id="2_hr4es"]
+[ext_resource type="Texture2D" uid="uid://bkaxknquro5rc" path="res://Assets/Characters/BlushCoast.png" id="3_yek4v"]
+[ext_resource type="Texture2D" uid="uid://o6gvcdhn6a7e" path="res://Assets/Characters/Camilo1.png" id="4_e4a5u"]
+[ext_resource type="Texture2D" uid="uid://y4ulwlu0ei4w" path="res://Assets/Characters/Camilo2.png" id="5_mcl67"]
+[ext_resource type="Texture2D" uid="uid://baiyqkd82t6dx" path="res://Assets/Sprites/Textbox/textboxbg.png" id="6_g87ye"]
+[ext_resource type="AudioStream" uid="uid://oxo2vrw8b4bo" path="res://Placeholders/Talk.wav" id="7_arfht"]
+[ext_resource type="Texture2D" uid="uid://j6bmt8pn8vap" path="res://Assets/Bgs/backgroundcasino2.png" id="8_g3syd"]
+[ext_resource type="FontFile" uid="uid://nyxr8wp2mlj2" path="res://Assets/Fonts/Main.otf" id="8_yek4v"]
+[ext_resource type="Texture2D" uid="uid://bq2q8j1ewsnxg" path="res://Assets/Sprites/Endings/wasitworthit.png" id="9_3hfsy"]
+[ext_resource type="Texture2D" uid="uid://cw8du1rmmg1qv" path="res://Assets/Sprites/Textbox/textboxoutlinee.png" id="9_g3syd"]
+[ext_resource type="Texture2D" uid="uid://bgwaj8ynqnjby" path="res://Assets/Sprites/Textbox/textboxaces.png" id="10_3hfsy"]
+[ext_resource type="PackedScene" uid="uid://bfbh6sg48k7vh" path="res://Scenes/choices.tscn" id="13_g3syd"]
+[ext_resource type="AudioStream" uid="uid://k5ue0ekxd1wm" path="res://Assets/Music/BadEnding.mp3" id="15_g3syd"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yek4v"]
+load_path = "res://.godot/imported/kissclosedEyes2.png-cb89fd97550522c714257a58e1a06e10.ctex"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bnfpw"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kuoo6"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="DeathEnding2" type="Control" unique_id=480785755]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hr4es")
+
+[node name="CharacterSprites2" type="Node" parent="." unique_id=45482079]
+
+[node name="MC_1" type="TextureRect" parent="CharacterSprites2" unique_id=1419330265]
+visible = false
+offset_left = 39.0
+offset_top = -121.0
+offset_right = 1061.0
+offset_bottom = 742.0
+mouse_filter = 2
+mouse_behavior_recursive = 1
+texture = ExtResource("2_arfht")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="MC_2" type="TextureRect" parent="CharacterSprites2" unique_id=1054286943]
+visible = false
+offset_left = 39.0
+offset_top = -121.0
+offset_right = 1061.0
+offset_bottom = 742.0
+mouse_filter = 2
+mouse_behavior_recursive = 1
+texture = ExtResource("3_yek4v")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Camilo_1" type="TextureRect" parent="CharacterSprites2" unique_id=1622486336]
+visible = false
+offset_left = 613.0
+offset_top = -138.0
+offset_right = 1129.0
+offset_bottom = 643.97455
+mouse_filter = 2
+mouse_behavior_recursive = 1
+texture = ExtResource("4_e4a5u")
+expand_mode = 1
+stretch_mode = 4
+flip_h = true
+
+[node name="Camilo_2" type="TextureRect" parent="CharacterSprites2" unique_id=159625683]
+visible = false
+offset_left = 613.0
+offset_top = -138.0
+offset_right = 1129.0
+offset_bottom = 643.97455
+mouse_filter = 2
+mouse_behavior_recursive = 1
+texture = ExtResource("5_mcl67")
+expand_mode = 1
+stretch_mode = 4
+flip_h = true
+
+[node name="Open" type="TextureRect" parent="." unique_id=2131242573]
+visible = false
+z_index = 1
+layout_mode = 0
+offset_right = 1174.4
+offset_bottom = 734.0
+texture = ExtResource("1_7ge75")
+expand_mode = 1
+
+[node name="Closed" type="TextureRect" parent="." unique_id=1307244048]
+visible = false
+z_index = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = 2.0
+offset_right = 14.400024
+offset_bottom = 88.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_hr4es")
+expand_mode = 1
+
+[node name="Bg" type="TextureRect" parent="." unique_id=2115631925]
+visible = false
+z_index = -1
+layout_mode = 0
+offset_top = -35.0
+offset_right = 1158.4
+offset_bottom = 689.0
+mouse_filter = 2
+texture = ExtResource("1_7ge75")
+expand_mode = 1
+
+[node name="KissTimer" type="Timer" parent="." unique_id=1931651600]
+wait_time = 0.5
+
+[node name="Bg2" type="TextureRect" parent="." unique_id=1407947006]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = -31.0
+offset_right = 1159.4
+offset_bottom = 693.0
+texture = SubResource("CompressedTexture2D_yek4v")
+expand_mode = 1
+
+[node name="Bg3" type="TextureRect" parent="." unique_id=946513716]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+layout_mode = 0
+offset_left = -19.0
+offset_top = -17.0
+offset_right = 1139.4
+offset_bottom = 707.0
+mouse_filter = 2
+texture = ExtResource("8_g3syd")
+expand_mode = 1
+
+[node name="Fish" type="TextureRect" parent="." unique_id=90788892]
+visible = false
+z_index = 55
+layout_mode = 0
+offset_left = -31.0
+offset_top = -16.0
+offset_right = 1127.4
+offset_bottom = 708.0
+mouse_filter = 2
+texture = ExtResource("9_3hfsy")
+expand_mode = 1
+
+[node name="TimeTillCredits" type="Timer" parent="." unique_id=1675631999]
+wait_time = 3.0
+
+[node name="TimeEndKiss" type="Timer" parent="." unique_id=1361715404]
+wait_time = 3.5
+
+[node name="Black" type="Panel" parent="." unique_id=1897560289]
+z_index = 5
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -287.0
+offset_top = -114.0
+offset_right = 858.0
+offset_bottom = 541.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bnfpw")
+
+[node name="CharacterSprites" type="Node" parent="." unique_id=569264996]
+
+[node name="Camilo1" type="TextureRect" parent="CharacterSprites" unique_id=1808150971]
+visible = false
+offset_left = -80.0
+offset_top = -95.0
+offset_right = 188.35373
+offset_bottom = 311.67786
+rotation = -0.0022595432
+scale = Vector2(1.923954, 1.9099401)
+mouse_filter = 2
+texture = ExtResource("4_e4a5u")
+expand_mode = 1
+
+[node name="Camilo2" type="TextureRect" parent="CharacterSprites" unique_id=1401791830]
+visible = false
+offset_left = -80.0
+offset_top = -99.0
+offset_right = 439.0
+offset_bottom = 687.5209
+mouse_filter = 2
+texture = ExtResource("5_mcl67")
+expand_mode = 1
+
+[node name="DialogBox" type="TextureRect" parent="." unique_id=1067872091]
+modulate = Color(1, 1, 1, 0.94509804)
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = -20.0
+offset_right = 583.25037
+offset_bottom = 33.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_g87ye")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Type" type="Timer" parent="DialogBox" unique_id=1625630969]
+wait_time = 0.02
+
+[node name="TalkSound" type="AudioStreamPlayer" parent="DialogBox" unique_id=1585282938]
+stream = ExtResource("7_arfht")
+
+[node name="Text1" type="Label" parent="DialogBox" unique_id=2031408451]
+visible = false
+texture_filter = 1
+texture_repeat = 1
+layout_mode = 0
+offset_left = 165.0
+offset_top = 524.0
+offset_right = 570.5
+offset_bottom = 597.5
+scale = Vector2(2, 2)
+theme_override_fonts/font = ExtResource("8_yek4v")
+theme_override_font_sizes/font_size = 16
+text = "Hello! i am mc"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+autowrap_trim_flags = 0
+
+[node name="Outline" type="TextureRect" parent="DialogBox" unique_id=690758694]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -2.0
+offset_right = 1129.0
+offset_bottom = 703.0
+mouse_filter = 2
+texture = ExtResource("9_g3syd")
+expand_mode = 1
+
+[node name="Outline2" type="TextureRect" parent="DialogBox" unique_id=719084222]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -2.0
+offset_right = 1129.0
+offset_bottom = 703.0
+mouse_filter = 2
+texture = ExtResource("10_3hfsy")
+expand_mode = 1
+
+[node name="Text" type="Label" parent="DialogBox" unique_id=2070931424]
+z_index = 2
+layout_mode = 0
+offset_left = 183.0
+offset_top = 541.0
+offset_right = 971.0
+offset_bottom = 661.0
+theme_override_fonts/font = ExtResource("8_yek4v")
+theme_override_font_sizes/font_size = 26
+text = "NAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Name" type="Label" parent="." unique_id=1227520686]
+z_index = 2
+layout_mode = 0
+offset_left = 167.0
+offset_top = 474.0
+offset_right = 339.0
+offset_bottom = 510.0
+theme_override_fonts/font = ExtResource("8_yek4v")
+theme_override_font_sizes/font_size = 26
+text = "You"
+
+[node name="NextDialogButton" type="Button" parent="." unique_id=1371554396]
+z_index = 20
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -131.0
+offset_top = -123.0
+offset_right = 183.93127
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_kuoo6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kuoo6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kuoo6")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_kuoo6")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_kuoo6")
+theme_override_styles/focus = SubResource("StyleBoxFlat_kuoo6")
+
+[node name="ChoiceBox" parent="." unique_id=307102041 instance=ExtResource("13_g3syd")]
+z_index = 25
+layout_mode = 1
+offset_left = 1282.0
+offset_top = 192.0
+offset_right = 1707.1748
+offset_bottom = 477.0
+
+[node name="Ending" type="AudioStreamPlayer" parent="." unique_id=355639001]
+stream = ExtResource("15_g3syd")
+volume_db = -4.561
+autoplay = true
+parameters/looping = true
+
+[connection signal="pressed" from="NextDialogButton" to="." method="_on_next_dialog_button_pressed"]

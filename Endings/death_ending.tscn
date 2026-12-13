@@ -1,0 +1,192 @@
+[gd_scene format=3 uid="uid://bdl4v8d2edpm2"]
+
+[ext_resource type="Script" uid="uid://cawk28klumr4b" path="res://Endings/death_ending.gd" id="1_jjvmr"]
+[ext_resource type="Texture2D" uid="uid://d11f774lpyutc" path="res://Assets/Sprites/Endings/atleastitendedrealy.png" id="1_k3fw3"]
+[ext_resource type="AudioStream" uid="uid://k5ue0ekxd1wm" path="res://Assets/Music/BadEnding.mp3" id="3_b8bvk"]
+[ext_resource type="Texture2D" uid="uid://o6gvcdhn6a7e" path="res://Assets/Characters/Camilo1.png" id="4_ddt8v"]
+[ext_resource type="Texture2D" uid="uid://y4ulwlu0ei4w" path="res://Assets/Characters/Camilo2.png" id="5_jjvmr"]
+[ext_resource type="Texture2D" uid="uid://baiyqkd82t6dx" path="res://Assets/Sprites/Textbox/textboxbg.png" id="6_aunev"]
+[ext_resource type="AudioStream" uid="uid://oxo2vrw8b4bo" path="res://Placeholders/Talk.wav" id="7_8bu7x"]
+[ext_resource type="FontFile" uid="uid://nyxr8wp2mlj2" path="res://Assets/Fonts/Main.otf" id="8_a7d5o"]
+[ext_resource type="Texture2D" uid="uid://cw8du1rmmg1qv" path="res://Assets/Sprites/Textbox/textboxoutlinee.png" id="9_kmaxj"]
+[ext_resource type="Texture2D" uid="uid://bgwaj8ynqnjby" path="res://Assets/Sprites/Textbox/textboxaces.png" id="10_1llmp"]
+
+[sub_resource type="GDScript" id="GDScript_ddt8v"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nk1yo"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="DeathEnding" type="Control" unique_id=1247551082]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jjvmr")
+
+[node name="Bg" type="TextureRect" parent="." unique_id=100202313]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_top = -30.0
+offset_right = 17.400024
+offset_bottom = 61.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_k3fw3")
+expand_mode = 1
+script = SubResource("GDScript_ddt8v")
+
+[node name="TimeBeforeCredits" type="Timer" parent="Bg" unique_id=1303756927]
+wait_time = 6.0
+
+[node name="Ending" type="AudioStreamPlayer" parent="." unique_id=1913743645]
+stream = ExtResource("3_b8bvk")
+volume_db = -4.561
+autoplay = true
+parameters/looping = true
+
+[node name="CharacterSprites" type="Node" parent="." unique_id=434101133]
+
+[node name="Camilo1" type="TextureRect" parent="CharacterSprites" unique_id=554183849]
+visible = false
+offset_left = -80.0
+offset_top = -95.0
+offset_right = 188.35373
+offset_bottom = 311.67786
+rotation = -0.0022595432
+scale = Vector2(1.923954, 1.9099401)
+mouse_filter = 2
+texture = ExtResource("4_ddt8v")
+expand_mode = 1
+
+[node name="Camilo2" type="TextureRect" parent="CharacterSprites" unique_id=280581994]
+visible = false
+offset_left = -80.0
+offset_top = -99.0
+offset_right = 439.0
+offset_bottom = 687.5209
+mouse_filter = 2
+texture = ExtResource("5_jjvmr")
+expand_mode = 1
+
+[node name="TimeTillCredits" type="Timer" parent="." unique_id=189646914]
+wait_time = 6.0
+
+[node name="DialogBox" type="TextureRect" parent="." unique_id=977301378]
+modulate = Color(1, 1, 1, 0.8352941)
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = -24.0
+offset_right = 594.5808
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_aunev")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Type" type="Timer" parent="DialogBox" unique_id=1991610122]
+wait_time = 0.02
+
+[node name="TalkSound" type="AudioStreamPlayer" parent="DialogBox" unique_id=711874146]
+stream = ExtResource("7_8bu7x")
+
+[node name="Text1" type="Label" parent="DialogBox" unique_id=1878479475]
+visible = false
+texture_filter = 1
+texture_repeat = 1
+layout_mode = 0
+offset_left = 165.0
+offset_top = 524.0
+offset_right = 570.5
+offset_bottom = 597.5
+scale = Vector2(2, 2)
+theme_override_fonts/font = ExtResource("8_a7d5o")
+theme_override_font_sizes/font_size = 16
+text = "Hello! i am mc"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+autowrap_trim_flags = 0
+
+[node name="Outline" type="TextureRect" parent="DialogBox" unique_id=1375357651]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -2.0
+offset_right = 1129.0
+offset_bottom = 703.0
+mouse_filter = 2
+texture = ExtResource("9_kmaxj")
+expand_mode = 1
+
+[node name="Outline2" type="TextureRect" parent="DialogBox" unique_id=1084248611]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -2.0
+offset_right = 1129.0
+offset_bottom = 703.0
+mouse_filter = 2
+texture = ExtResource("10_1llmp")
+expand_mode = 1
+
+[node name="Text" type="Label" parent="DialogBox" unique_id=117607428]
+z_index = 2
+layout_mode = 0
+offset_left = 183.0
+offset_top = 541.0
+offset_right = 971.0
+offset_bottom = 661.0
+theme_override_fonts/font = ExtResource("8_a7d5o")
+theme_override_font_sizes/font_size = 26
+text = "NAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Name" type="Label" parent="." unique_id=1146923445]
+z_index = 2
+layout_mode = 0
+offset_left = 166.0
+offset_top = 467.0
+offset_right = 338.0
+offset_bottom = 503.0
+theme_override_fonts/font = ExtResource("8_a7d5o")
+theme_override_font_sizes/font_size = 26
+text = "NAME"
+
+[node name="NextDialogButton" type="Button" parent="." unique_id=1335708221]
+z_index = 20
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_right = 1130.0
+offset_bottom = 677.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_nk1yo")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nk1yo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_nk1yo")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_nk1yo")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_nk1yo")
+theme_override_styles/focus = SubResource("StyleBoxFlat_nk1yo")
+
+[node name="Black" type="ColorRect" parent="." unique_id=2104744107]
+layout_mode = 0
+offset_right = 1170.0
+offset_bottom = 706.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[connection signal="pressed" from="NextDialogButton" to="." method="_on_next_dialog_button_pressed"]

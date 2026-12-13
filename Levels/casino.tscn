@@ -1,0 +1,158 @@
+[gd_scene format=3 uid="uid://c7gtkby2an32h"]
+
+[ext_resource type="Script" uid="uid://c1kqlea07ft0e" path="res://Levels/casino.gd" id="1_ck5rl"]
+[ext_resource type="Texture2D" uid="uid://j6bmt8pn8vap" path="res://Assets/Bgs/backgroundcasino2.png" id="1_ncrn0"]
+[ext_resource type="Texture2D" uid="uid://o6gvcdhn6a7e" path="res://Assets/Characters/Camilo1.png" id="2_ck5rl"]
+[ext_resource type="Texture2D" uid="uid://y4ulwlu0ei4w" path="res://Assets/Characters/Camilo2.png" id="3_ck5rl"]
+[ext_resource type="Texture2D" uid="uid://baiyqkd82t6dx" path="res://Assets/Sprites/Textbox/textboxbg.png" id="5_pirwi"]
+[ext_resource type="AudioStream" uid="uid://oxo2vrw8b4bo" path="res://Placeholders/Talk.wav" id="6_sv2gw"]
+[ext_resource type="FontFile" uid="uid://nyxr8wp2mlj2" path="res://Assets/Fonts/Main.otf" id="7_pirwi"]
+[ext_resource type="Texture2D" uid="uid://cw8du1rmmg1qv" path="res://Assets/Sprites/Textbox/textboxoutlinee.png" id="7_y5bvp"]
+[ext_resource type="Texture2D" uid="uid://bgwaj8ynqnjby" path="res://Assets/Sprites/Textbox/textboxaces.png" id="8_2kx84"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ck5rl"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="Casino" type="Control" unique_id=215094906]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ck5rl")
+
+[node name="CharacterSprites" type="Node" parent="." unique_id=1293785352]
+
+[node name="Camilo1" type="TextureRect" parent="CharacterSprites" unique_id=544677803]
+visible = false
+offset_left = -80.0
+offset_top = -95.0
+offset_right = 188.35373
+offset_bottom = 311.67786
+rotation = -0.0022595432
+scale = Vector2(1.923954, 1.9099401)
+mouse_filter = 2
+texture = ExtResource("2_ck5rl")
+expand_mode = 1
+
+[node name="Camilo2" type="TextureRect" parent="CharacterSprites" unique_id=1695556805]
+visible = false
+offset_left = -80.0
+offset_top = -99.0
+offset_right = 439.0
+offset_bottom = 687.5209
+mouse_filter = 2
+texture = ExtResource("3_ck5rl")
+expand_mode = 1
+
+[node name="Bg" type="TextureRect" parent="." unique_id=283714577]
+z_index = -2
+layout_mode = 0
+offset_right = 1169.0667
+offset_bottom = 685.0
+texture = ExtResource("1_ncrn0")
+
+[node name="DialogBox" type="TextureRect" parent="." unique_id=90400603]
+modulate = Color(1, 1, 1, 0.94509804)
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = -24.0
+offset_right = -17.265015
+offset_bottom = 181.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_pirwi")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Type" type="Timer" parent="DialogBox" unique_id=1256456988]
+wait_time = 0.02
+
+[node name="TalkSound" type="AudioStreamPlayer" parent="DialogBox" unique_id=1665575019]
+stream = ExtResource("6_sv2gw")
+
+[node name="Text1" type="Label" parent="DialogBox" unique_id=545722195]
+visible = false
+texture_filter = 1
+texture_repeat = 1
+layout_mode = 0
+offset_left = 165.0
+offset_top = 524.0
+offset_right = 570.5
+offset_bottom = 597.5
+scale = Vector2(2, 2)
+theme_override_fonts/font = ExtResource("7_pirwi")
+theme_override_font_sizes/font_size = 16
+text = "Hello! i am mc"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+autowrap_trim_flags = 0
+
+[node name="Outline" type="TextureRect" parent="DialogBox" unique_id=1859733165]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -2.0
+offset_right = 1129.0
+offset_bottom = 703.0
+texture = ExtResource("7_y5bvp")
+expand_mode = 1
+
+[node name="Outline2" type="TextureRect" parent="DialogBox" unique_id=2089745289]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -2.0
+offset_right = 1129.0
+offset_bottom = 703.0
+texture = ExtResource("8_2kx84")
+expand_mode = 1
+
+[node name="Text" type="Label" parent="DialogBox" unique_id=407462117]
+z_index = 2
+layout_mode = 0
+offset_left = 183.0
+offset_top = 541.0
+offset_right = 971.0
+offset_bottom = 661.0
+theme_override_fonts/font = ExtResource("7_pirwi")
+theme_override_font_sizes/font_size = 26
+text = "NAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Name" type="Label" parent="." unique_id=1699981818]
+z_index = 2
+layout_mode = 0
+offset_left = 166.0
+offset_top = 467.0
+offset_right = 338.0
+offset_bottom = 503.0
+theme_override_fonts/font = ExtResource("7_pirwi")
+theme_override_font_sizes/font_size = 26
+text = "NAME"
+
+[node name="NextDialogButton" type="Button" parent="." unique_id=744128902]
+z_index = 20
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_right = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_ck5rl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ck5rl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ck5rl")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_ck5rl")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_ck5rl")
+theme_override_styles/focus = SubResource("StyleBoxFlat_ck5rl")
+
+[connection signal="pressed" from="NextDialogButton" to="." method="_on_next_dialog_button_pressed"]

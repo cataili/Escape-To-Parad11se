@@ -1,0 +1,202 @@
+[gd_scene format=3 uid="uid://35m20h63lwqb"]
+
+[ext_resource type="Texture2D" uid="uid://cuiln3c7ju2u8" path="res://Assets/Sprites/Endings/sunsetending.png" id="1_2h04v"]
+[ext_resource type="Script" uid="uid://dufs2c407v5de" path="res://Endings/win_romantic.gd" id="1_3cvu2"]
+[ext_resource type="Texture2D" uid="uid://cx7iq2jv760s0" path="res://Assets/Sprites/Endings/camgoodending.png" id="3_t5xx7"]
+[ext_resource type="Texture2D" uid="uid://o6gvcdhn6a7e" path="res://Assets/Characters/Camilo1.png" id="3_vweha"]
+[ext_resource type="Texture2D" uid="uid://y4ulwlu0ei4w" path="res://Assets/Characters/Camilo2.png" id="4_t5xx7"]
+[ext_resource type="Texture2D" uid="uid://baiyqkd82t6dx" path="res://Assets/Sprites/Textbox/textboxbg.png" id="5_ie341"]
+[ext_resource type="AudioStream" uid="uid://oxo2vrw8b4bo" path="res://Placeholders/Talk.wav" id="6_folcy"]
+[ext_resource type="FontFile" uid="uid://nyxr8wp2mlj2" path="res://Assets/Fonts/Main.otf" id="7_ffy5c"]
+[ext_resource type="Texture2D" uid="uid://cw8du1rmmg1qv" path="res://Assets/Sprites/Textbox/textboxoutlinee.png" id="8_u61s6"]
+[ext_resource type="Texture2D" uid="uid://bgwaj8ynqnjby" path="res://Assets/Sprites/Textbox/textboxaces.png" id="9_s5k75"]
+[ext_resource type="AudioStream" uid="uid://yf3mlmtaqb1l" path="res://Assets/Music/GoodEnding.mp3" id="11_ie341"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g7pa3"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b8cfn"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="WinRomantic" type="Control" unique_id=1000972022]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_3cvu2")
+
+[node name="Bg" type="TextureRect" parent="." unique_id=1321731238]
+layout_mode = 0
+offset_top = -16.0
+offset_right = 1160.0
+offset_bottom = 709.0
+mouse_filter = 2
+texture = ExtResource("1_2h04v")
+expand_mode = 1
+
+[node name="Bg2" type="TextureRect" parent="." unique_id=1532436034]
+modulate = Color(1, 1, 1, 0)
+z_index = 50
+layout_mode = 0
+offset_left = 3.0
+offset_top = -17.0
+offset_right = 1153.4
+offset_bottom = 702.0
+texture = ExtResource("3_t5xx7")
+expand_mode = 1
+
+[node name="TimeTillCredits" type="Timer" parent="." unique_id=2003730053]
+wait_time = 6.0
+
+[node name="Black" type="Panel" parent="." unique_id=792635457]
+z_index = 5
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -9.0
+offset_right = 1127.0
+offset_bottom = 646.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_g7pa3")
+
+[node name="CharacterSprites" type="Node" parent="." unique_id=784449601]
+
+[node name="Camilo1" type="TextureRect" parent="CharacterSprites" unique_id=2073934356]
+visible = false
+offset_left = -80.0
+offset_top = -95.0
+offset_right = 188.35373
+offset_bottom = 311.67786
+rotation = -0.0022595432
+scale = Vector2(1.923954, 1.9099401)
+mouse_filter = 2
+texture = ExtResource("3_vweha")
+expand_mode = 1
+
+[node name="Camilo2" type="TextureRect" parent="CharacterSprites" unique_id=2089289097]
+visible = false
+offset_left = -80.0
+offset_top = -99.0
+offset_right = 439.0
+offset_bottom = 687.5209
+mouse_filter = 2
+texture = ExtResource("4_t5xx7")
+expand_mode = 1
+
+[node name="DialogBox" type="TextureRect" parent="." unique_id=322818037]
+modulate = Color(1, 1, 1, 0.94509804)
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = -24.0
+offset_right = 2095.89
+offset_bottom = 644.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("5_ie341")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Type" type="Timer" parent="DialogBox" unique_id=1358951088]
+wait_time = 0.02
+
+[node name="TalkSound" type="AudioStreamPlayer" parent="DialogBox" unique_id=1286762443]
+stream = ExtResource("6_folcy")
+
+[node name="Text1" type="Label" parent="DialogBox" unique_id=689590189]
+visible = false
+texture_filter = 1
+texture_repeat = 1
+layout_mode = 0
+offset_left = 165.0
+offset_top = 524.0
+offset_right = 570.5
+offset_bottom = 597.5
+scale = Vector2(2, 2)
+theme_override_fonts/font = ExtResource("7_ffy5c")
+theme_override_font_sizes/font_size = 16
+text = "Hello! i am mc"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+autowrap_trim_flags = 0
+
+[node name="Outline" type="TextureRect" parent="DialogBox" unique_id=158241261]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -2.0
+offset_right = 1129.0
+offset_bottom = 703.0
+mouse_filter = 2
+texture = ExtResource("8_u61s6")
+expand_mode = 1
+
+[node name="Outline2" type="TextureRect" parent="DialogBox" unique_id=168574201]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -2.0
+offset_right = 1129.0
+offset_bottom = 703.0
+mouse_filter = 2
+texture = ExtResource("9_s5k75")
+expand_mode = 1
+
+[node name="Text" type="Label" parent="DialogBox" unique_id=1463099539]
+z_index = 2
+layout_mode = 0
+offset_left = 183.0
+offset_top = 541.0
+offset_right = 971.0
+offset_bottom = 661.0
+theme_override_fonts/font = ExtResource("7_ffy5c")
+theme_override_font_sizes/font_size = 26
+text = "NAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Name" type="Label" parent="." unique_id=1239436435]
+z_index = 2
+layout_mode = 0
+offset_left = 166.0
+offset_top = 467.0
+offset_right = 338.0
+offset_bottom = 503.0
+theme_override_fonts/font = ExtResource("7_ffy5c")
+theme_override_font_sizes/font_size = 26
+text = "NAME"
+
+[node name="NextDialogButton" type="Button" parent="." unique_id=1695102589]
+z_index = 20
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_right = 1130.0
+offset_bottom = 677.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_b8cfn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_b8cfn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_b8cfn")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_b8cfn")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_b8cfn")
+theme_override_styles/focus = SubResource("StyleBoxFlat_b8cfn")
+
+[node name="Ending" type="AudioStreamPlayer" parent="." unique_id=974424655]
+stream = ExtResource("11_ie341")
+volume_db = -4.561
+autoplay = true
+parameters/looping = true
+
+[connection signal="pressed" from="NextDialogButton" to="." method="_on_next_dialog_button_pressed"]
